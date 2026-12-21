@@ -524,20 +524,6 @@ section[id] { scroll-margin-top: 84px; }
 
 .service p { color: #4a4238; margin-bottom: 0; }
 
-/* ---------- Opening soon (dark band) ---------- */
-.about { background: var(--color-espresso); color: var(--color-cream); }
-
-.opening-inner {
-  max-width: 760px;
-  margin: 0 auto;
-  padding: var(--space-xl) var(--space-md);
-}
-
-.about h2 { color: var(--color-cream); }
-.about .section-kicker { color: var(--color-brass-light); }
-.about p { color: rgba(243, 236, 222, 0.88); }
-.about .link-arrow { color: var(--color-brass-light); border-color: var(--color-brass-light); }
-
 /* ---------- Location ---------- */
 .location-details {
   margin-top: var(--space-md);
